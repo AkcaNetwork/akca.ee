@@ -11,18 +11,23 @@
       "permanent": false
     },
     {
+      "source": "/everyone",
+      "destination": "https://akca.network/everyone",
+      "permanent": false
+    },
+    {
       "source": "/x402",
       "destination": "https://akca.network/x402",
       "permanent": false
     },
     {
       "source": "/akcavpn",
-      "destination": "https://akca.network/akcavpn",
+      "destination": "https://www.akcavpn.com/",
       "permanent": false
     },
     {
       "source": "/catalyst",
-      "destination": "https://akca.network/catalyst",
+      "destination": "https://akca.network/",
       "permanent": false
     },
     {
@@ -37,7 +42,7 @@
     },
     {
       "source": "/discord",
-      "destination": "https://discord.gg/akca",
+      "destination": "https://akca.network/",
       "permanent": false
     },
     {
